@@ -1,0 +1,12 @@
+class Solution {
+    public int height(Node root) {
+        // code here
+        if(root==null) return -1;
+        
+            int a=height(root.right);
+            
+            int b=height(root.left);
+            
+            return 1 + Math.max(a,b);
+    }
+}
