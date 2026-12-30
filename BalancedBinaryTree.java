@@ -18,7 +18,7 @@ class Solution {
         if (root==null) return -1;
         int rootleft= height(root.left);
         int rootright = height(root.right);
-        return 1+ Math.max(rootleft,rootleft);
+        return 1+ Math.max(rootleft,rootright);
 
     }
     public boolean isBalanced(TreeNode root) {
